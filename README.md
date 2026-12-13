@@ -69,6 +69,8 @@ A single end-to-end DevSecOps scenario — **"Secure Feature Delivery"** — tha
 
 ## ⚡ Command reference
 
+Full, explained cheat sheet: [`notes/git-commands.md`](./notes/git-commands.md). The highlights:
+
 | Area | Command | What it does |
 |---|---|---|
 | Inspect | `git cat-file -p HEAD` | Print a commit's tree, parent(s), author |
@@ -99,7 +101,7 @@ A single end-to-end DevSecOps scenario — **"Secure Feature Delivery"** — tha
 
 I'm transitioning into a **Cloud Security Engineer / DevSecOps** role. This repo is Module 3 of a structured, security-first learning path.
 
-- **Certifications:** AWS Cloud Practitioner · CompTIA Security+ · Microsoft Azure Fundamentals *(working toward RHCSA, AWS CloudOps, HashiCorp Terraform Associate)*
+- **Certifications:** AWS Cloud Practitioner · CompTIA Security+ · Microsoft Azure Fundamentals *(working toward AWS Solutions Architect – Associate, AWS CloudOps, HashiCorp Terraform Associate)*
 - **Other modules:** _link your other `devsecops-NN-*` repos here as you build them_
 
 *Built with signed commits and a PR-gated `main` — the repo's own history is part of the demonstration.*
